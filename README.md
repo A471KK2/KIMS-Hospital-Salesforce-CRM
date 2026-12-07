@@ -183,49 +183,55 @@ Dashboard components: Total Patients, Patients by Status, Patients by City, Doct
 ### 🏠 Salesforce Application
  
 <p align="center">
-  <img src="screenshots/application.png" alt="KingsWay Hospital CRM Lightning app" width="800">
+  <img src="KingsWay Hospital CRM Lightning app.png" alt="KingsWay Hospital CRM Lightning app" width="800">
   <br>
   <em>Figure 1: KingsWay Hospital CRM Lightning app</em>
 </p>
 ### 🗃️ Data Model
  
 <p align="center">
-  <img src="screenshots/data-model.png" alt="Data model in Schema Builder" width="800">
+  <img src="Data model in Schema Builder.png" alt="Data model in Schema Builder" width="800">
   <br>
   <em>Figure 2: Objects and relationships</em>
 </p>
 ### 👤 Patient Management
  
 <p align="center">
-  <img src="screenshots/patient-management.png" alt="Patient record page" width="800">
+  <img src="Patient record page 1.png" alt="Patient record page Part 1" width="800">
+  <br>
+  <em>Figure 3: Patient record with related lists</em>
+</p>
+
+<p align="center">
+  <img src="Patient record page 2.png" alt="Patient record page Part 2" width="800">
   <br>
   <em>Figure 3: Patient record with related lists</em>
 </p>
 ### 🔐 Security
  
 <p align="center">
-  <img src="screenshots/role-hierarchy.png" alt="Role hierarchy" width="800">
+  <img src="Role hierarchy.png" alt="Role hierarchy" width="800">
   <br>
   <em>Figure 4: Role hierarchy</em>
 </p>
 ### ⚙️ Automation
  
 <p align="center">
-  <img src="screenshots/patient-registration-flow.png" alt="Patient Registration screen flow" width="800">
+  <img src="Patient Registration screen flow.png" alt="Patient Registration screen flow" width="800">
   <br>
   <em>Figure 5: Patient_Registration screen flow</em>
 </p>
 ### 📊 Reports
  
 <p align="center">
-  <img src="screenshots/reports.png" alt="Hospital reports" width="800">
+  <img src="Hospital reports.png" alt="Hospital reports" width="800">
   <br>
   <em>Figure 6: Hospital reports</em>
 </p>
 ### 📈 Dashboard
  
 <p align="center">
-  <img src="screenshots/dashboard.png" alt="Hospital management dashboard" width="800">
+  <img src="Hospital management dashboard.png" alt="Hospital management dashboard" width="800">
   <br>
   <em>Figure 7: KIMS KingsWay Hospital Dashboard</em>
 </p>
