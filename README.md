@@ -199,13 +199,13 @@ Dashboard components: Total Patients, Patients by Status, Patients by City, Doct
 <p align="center">
   <img src="Patient record page 1.png" alt="Patient record page Part 1" width="800">
   <br>
-  <em>Figure 3: Patient record with related lists</em>
+  <em>Figure 3.1: Patient record with related lists</em>
 </p>
 
 <p align="center">
   <img src="Patient record page 2.png" alt="Patient record page Part 2" width="800">
   <br>
-  <em>Figure 3: Patient record with related lists</em>
+  <em>Figure 3.2: Patient record with related lists</em>
 </p>
 ### 🔐 Security
  
