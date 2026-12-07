@@ -253,7 +253,7 @@ Testing uses synthetic data and one demo user per role.
 - A Proof of Concept in a Developer Edition org, using synthetic data only
 - One hospital only, with no multi-site support
 - No Apex. Profile merging, a patient portal and one-click login are outside declarative Salesforce, so they are proposed
-- OTP is simulated by email. Real SMS OTP, ABHA verification, payment gateways and integration with hospital systems are not built
+- Notification is simulated by email. Real SMS OTP/Notification, ABHA verification, payment gateways and integration with hospital systems are not built
 - No healthcare regulatory or privacy compliance is claimed. A production system needs a security, privacy and legal review
 ---
  
